@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="École Polytechnique Internationale (EPI) - Formation d'excellence en ingénierie et technologies à Yamoussoukro, Côte d'Ivoire.">
+    <title>École Polytechnique Internationale (EPI)</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-bg {
+            background-image: url('EPIM.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Custom styles for better responsiveness and polish */
+        @media (max-width: 768px) {
+            .nav-mobile {
+                display: block;
+            }
+            .nav-desktop {
+                display: none;
+            }
+        }
+        @media (min-width: 769px) {
+            .nav-mobile {
+                display: none;
+            }
+            .nav-desktop {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navigation -->
+    <header class="bg-gradient-to-r from-blue-900 via-blue-800 to-red-700 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <div class="w-16 h-16 rounded-full overflow-hidden flex items-center justify-center bg-white border-2 border-yellow-300">
+                    <img src="EPIS.jpg" alt="Logo EPI" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://via.placeholder.com/64?text=EPI';">
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold">École Polytechnique Internationale (EPI)</h1>
+                    <p class="text-sm text-blue-200">Excellence & Innovation</p>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuToggle" class="md:hidden text-2xl">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop hidden md:flex items-center gap-6">
+                <a href="#accueil" class="hover:text-yellow-300 transition">Accueil</a>
+                <a href="#formations" class="hover:text-yellow-300 transition">Formations</a>
+                <a href="#admissions" class="hover:text-yellow-300 transition">Admissions</a>
+                <a href="#recherche" class="hover:text-yellow-300 transition">Recherche</a>
+                <a href="#vie-campus" class="hover:text-yellow-300 transition">Vie sur Campus</a>
+                <a href="#apropos" class="hover:text-yellow-300 transition">À Propos</a>
+                <a href="#contact" class="hover:text-yellow-300 transition">Contact</a>
+            </nav>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav id="mobileMenu" class="nav-mobile hidden md:hidden bg-blue-800 px-4 py-4 space-y-4">
+            <a href="#accueil" class="block hover:text-yellow-300 transition">Accueil</a>
+            <a href="#formations" class="block hover:text-yellow-300 transition">Formations</a>
+            <a href="#admissions" class="block hover:text-yellow-300 transition">Admissions</a>
+            <a href="#recherche" class="block hover:text-yellow-300 transition">Recherche</a>
+            <a href="#vie-campus" class="block hover:text-yellow-300 transition">Vie sur Campus</a>
+            <a href="#apropos" class="block hover:text-yellow-300 transition">À Propos</a>
+            <a href="#contact" class="block hover:text-yellow-300 transition">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative hero-bg h-[600px] flex items-center justify-center text-white overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900 opacity-60"></div>
+        <div class="relative z-10 text-center px-6 md:px-16">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Bienvenue à l'École Polytechnique Internationale</h1>
+            <p class="text-xl md:text-2xl mb-8">Former les leaders de demain en ingénierie, sciences et technologies. Devise : Le savoir, le savoir-vivre, le savoir-être.</p>
+            <a href="#admissions" class="bg-yellow-300 text-blue-900 px-8 py-3 rounded-full font-bold hover:bg-yellow-200 transition">Découvrez nos programmes</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-12">À Propos de l'EPI</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <img src="EPIJ.jpg" alt="Campus EPI" class="w-full h-96 object-cover rounded-xl shadow-lg">
+                </div>
+                <div class="flex flex-col justify-center">
+                    <p class="text-lg mb-6">L'École Polytechnique Internationale (EPI) de Yamoussoukro est un établissement d'enseignement supérieur dédié à la formation de techniciens supérieurs et d'ingénieurs hautement qualifiés. Fondée en [Année de Fondation], l'EPI combine excellence académique, innovation et valeurs humaines pour préparer les étudiants aux défis mondiaux.</p>
+                    <ul class="list-disc pl-6 space-y-2 text-lg">
+                        <li>Plus de 5000 diplômés dans le monde</li>
+                        <li>Partenariats avec des universités internationales</li>
+                        <li>Campus moderne avec laboratoires de pointe</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations Section -->
+    <section id="formations" class="py-16 bg-gradient-to-r from-blue-900 to-blue-700 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Nos Formations</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Formation Card 1 -->
+                <div class="bg-blue-800 rounded-xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <h3 class="text-2xl font-bold mb-4">Génie Civil Travaux Publics (GTP)</h3>
+                    <p class="mb-4">Formation en conception et gestion de projets d'infrastructures publiques.</p>
+                    <a href="#" class="text-yellow-300 hover:underline">En savoir plus</a>
+                </div>
+                <!-- Formation Card 2 -->
+                <div class="bg-blue-800 rounded-xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <h3 class="text-2xl font-bold mb-4">Génie Civil Bâtiment (GTBAT)</h3>
+                    <p class="mb-4">Spécialisation en construction et architecture durable.</p>
+                    <a href="#" class="text-yellow-300 hover:underline">En savoir plus</a>
+                </div>
+                <!-- Formation Card 3 -->
+                <div class="bg-blue-800 rounded-xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <h3 class="text-2xl font-bold mb-4">Topographie</h3>
+                    <p class="mb-4">Techniques avancées de mesure et cartographie.</p>
+                    <a href="#" class="text-yellow-300 hover:underline">En savoir plus</a>
+                </div>
+                <!-- Add more cards as needed -->
+                <div class="bg-blue-800 rounded-xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <h3 class="text-2xl font-bold mb-4">Ressources Humaines et Communication (RHCOM)</h3>
+                    <p class="mb-4">Gestion des talents et stratégies de communication.</p>
+                    <a href="#" class="text-yellow-300 hover:underline">En savoir plus</a>
+                </div>
+                <div class="bg-blue-800 rounded-xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <h3 class="text-2xl font-bold mb-4">Hôtellerie et Tourisme</h3>
+                    <p class="mb-4">Formation professionnelle en gestion hôtelière.</p>
+                    <a href="#" class="text-yellow-300 hover:underline">En savoir plus</a>
+                </div>
+                <div class="bg-blue-800 rounded-xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <h3 class="text-2xl font-bold mb-4">Informatique et Réseaux</h3>
+                    <p class="mb-4">Développement logiciel et cybersécurité.</p>
+                    <a href="#" class="text-yellow-300 hover:underline">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section id="admissions" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-12">Admissions</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Processus d'Admission</h3>
+                    <ol class="list-decimal pl-6 space-y-4">
+                        <li>Soumettez votre candidature en ligne</li>
+                        <li>Passez les tests d'entrée</li>
+                        <li>Entretien avec le comité</li>
+                        <li>Confirmation et inscription</li>
+                    </ol>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Exigences</h3>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>Baccalauréat ou équivalent</li>
+                        <li>Notes académiques excellentes</li>
+                        <li>Lettres de recommandation</li>
+                        <li>Frais d'inscription : [Montant]</li>
+                    </ul>
+                    <a href="#" class="mt-6 inline-block bg-blue-900 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition">Postuler maintenant</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recherche Section -->
+    <section id="recherche" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-12">Recherche et Innovation</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <img src="EPIF.jpg" alt="Recherche" class="w-full h-48 object-cover mb-4 rounded">
+                    <h3 class="text-xl font-bold mb-2">Projets en Cours</h3>
+                    <p>Développement de technologies durables pour l'Afrique.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <img src="EPIL.jpg" alt="Laboratoires" class="w-full h-48 object-cover mb-4 rounded">
+                    <h3 class="text-xl font-bold mb-2">Laboratoires</h3>
+                    <p>Équipements de pointe pour la recherche appliquée.</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <img src="EPIY.jpg" alt="Publications" class="w-full h-48 object-cover mb-4 rounded">
+                    <h3 class="text-xl font-bold mb-2">Publications</h3>
+                    <p>Plus de 200 articles publiés annuellement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vie sur Campus Section -->
+    <section id="vie-campus" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-12">Vie sur Campus</h2>
+            <div class="relative w-full max-w-5xl mx-auto overflow-hidden">
+                <!-- Carousel Track -->
+                <div id="campus-carousel-track" class="flex transition-transform duration-700 ease-in-out">
+                    <div class="min-w-full"><img src="EPIA.jpg" alt="Campus 1" class="w-full h-96 object-cover"></div>
+                    <div class="min-w-full"><img src="EPIB.jpg" alt="Campus 2" class="w-full h-96 object-cover"></div>
+                    <div class="min-w-full"><img src="EPIH.jpg" alt="Campus 3" class="w-full h-96 object-cover"></div>
+                </div>
+                <!-- Prev/Next Buttons -->
+                <button id="campus-prev" class="absolute top-1/2 left-4 -translate-y-1/2 bg-blue-900/70 text-white p-3 rounded-full hover:bg-red-600">&#10094;</button>
+                <button id="campus-next" class="absolute top-1/2 right-4 -translate-y-1/2 bg-blue-900/70 text-white p-3 rounded-full hover:bg-red-600">&#10095;</button>
+                <!-- Dots -->
+                <div id="campus-dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"></div>
+            </div>
+            <p class="text-center mt-8 text-lg">Découvrez notre campus dynamique avec clubs, événements et installations sportives.</p>
+        </div>
+    </section>
+
+    <!-- Actualités Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-12">Actualités</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="EPIY.jpg" alt="Actualité 1" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2">Journée d'Excellence le 19/12/2025</h3>
+                        <p class="text-sm text-gray-500">Célébration des meilleurs étudiants.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="EPIF.jpg" alt="Actualité 2" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2">Journée Scientifique</h3>
+                        <p class="text-sm text-gray-500">Présentations de recherches innovantes.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="EPIL.jpg" alt="Actualité 3" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2">Documents pour les Cartes de Bus</h3>
+                        <p class="text-sm text-gray-500">Informations pour les étudiants.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-blue-900 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Contactez-Nous</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Informations</h3>
+                    <p>Yamoussoukro, Côte d'Ivoire</p>
+                    <p>Email: epiyamoussoukro@gmail.com</p>
+                    <p>BP 1912 Yamoussoukro</p>
+                    <p>Tél: 0798936723</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Envoyez un Message</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Nom" class="w-full p-3 rounded bg-blue-800 text-white">
+                        <input type="email" placeholder="Email" class="w-full p-3 rounded bg-blue-800 text-white">
+                        <textarea placeholder="Message" class="w-full p-3 rounded bg-blue-800 text-white h-32"></textarea>
+                        <button type="submit" class="bg-yellow-300 text-blue-900 px-6 py-3 rounded-full font-bold hover:bg-yellow-200 transition">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-yellow-300">EPI</h3>
+                    <p>École Polytechnique Internationale - Former les ingénieurs de demain.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-yellow-300">Liens Rapides</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#formations" class="hover:text-yellow-300">Programmes</a></li>
+                        <li><a href="#admissions" class="hover:text-yellow-300">Inscription</a></li>
+                        <li><a href="#actualites" class="hover:text-yellow-300">Actualités</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-yellow-300">Ressources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-yellow-300">Bibliothèque</a></li>
+                        <li><a href="#" class="hover:text-yellow-300">Carrières</a></li>
+                        <li><a href="#" class="hover:text-yellow-300">Alumni</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-yellow-300">Suivez-Nous</h3>
+                    <div class="flex gap-4">
+                        <a href="#"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                        <a href="#"><i data-lucide="twitter" class="w-6 h-6"></i></a>
+                        <a href="#"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                        <a href="#"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-blue-700 mt-8 pt-4 text-center text-blue-300">
+                <p>&copy; 2025 École Polytechnique Internationale. Tous droits réservés.</p>
+                <p>Développé par Kamagate Siaka, Étudiant GTP2</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Campus Carousel
+        const campusTrack = document.getElementById('campus-carousel-track');
+        const campusSlides = campusTrack.querySelectorAll('div');
+        const campusPrev = document.getElementById('campus-prev');
+        const campusNext = document.getElementById('campus-next');
+        const campusDots = document.getElementById('campus-dots');
+
+        let campusIndex = 0;
+        const campusTotal = campusSlides.length;
+
+        // Create Dots
+        for (let i = 0; i < campusTotal; i++) {
+            const dot = document.createElement('span');
+            dot.classList.add('w-3', 'h-3', 'rounded-full', 'bg-white/50', 'cursor-pointer');
+            dot.addEventListener('click', () => campusGoTo(i));
+            campusDots.appendChild(dot);
+        }
+
+        function campusUpdateDots() {
+            Array.from(campusDots.children).forEach((dot, i) => {
+                dot.classList.toggle('bg-white', i === campusIndex);
+                dot.classList.toggle('bg-white/50', i !== campusIndex);
+            });
+        }
+
+        function campusGoTo(i) {
+            campusIndex = i;
+            campusTrack.style.transform = `translateX(-${campusIndex * 100}%)`;
+            campusUpdateDots();
+        }
+
+        campusNext.addEventListener('click', () => {
+            campusIndex = (campusIndex + 1) % campusTotal;
+            campusGoTo(campusIndex);
+        });
+
+        campusPrev.addEventListener('click', () => {
+            campusIndex = (campusIndex - 1 + campusTotal) % campusTotal;
+            campusGoTo(campusIndex);
+        });
+
+        campusUpdateDots();
+        setInterval(() => campusNext.click(), 5000);
+    </script>
+
+</body>
+</html>25,3sExpert
